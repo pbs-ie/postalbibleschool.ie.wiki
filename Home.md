@@ -1,1 +1,1 @@
-Welcome to the laravel-server wiki!
+Welcome to the Postal Bible School website wiki!
